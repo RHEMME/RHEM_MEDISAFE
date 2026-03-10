@@ -9,7 +9,7 @@ if(!isset($_SESSION['username'])){
 // --- SECURE AI API CONNECTION START ---
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['action'] === 'ask_ai') {
     $userMessage = $_POST['message'];
-    $apiKey = 'AIzaSyBXdHLsAQOhR5iYlo4keS3AUEycWu-M41U';
+    $apiKey = '';// api key sa gemeni studio
 
     if (empty($apiKey)) {
         echo "Error: API Key missing.";
@@ -264,4 +264,5 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
     }
 </script>
 </body>
+
 </html>
