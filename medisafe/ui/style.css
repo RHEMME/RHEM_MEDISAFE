@@ -1,0 +1,43 @@
+/* style.css */
+/* 1. Default (Light Mode) Colors */
+:root {
+    --bg-body: linear-gradient(135deg, #4facfe, #00f2fe);
+    --bg-card: #ffffff;
+    --text-color: #333333;
+}
+
+/* 2. Dark Mode Colors (Activated by the Button) */
+.dark-mode {
+    --bg-body: #121212; /* Dark grey/black background */
+    --bg-card: #1e1e1e; /* Slightly lighter card background */
+    --text-color: #f1f1f1; /* White text */
+}
+#darkModeToggle {
+    position: fixed !important;    /* Forces it to float over everything */
+    bottom: 30px !important;       /* Locks it to the bottom */
+    left: 30px !important;         /* Locks it to the left */
+    width: 60px !important;        /* Fixed width */
+    height: 60px !important;       /* Fixed height */
+    border-radius: 50% !important; /* FORCES it to be a circle */
+    
+    /* Centering the icon */
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+
+    /* Styling */
+    background: #4364F7 !important;
+    color: white !important;
+    border: none !important;
+    cursor: pointer !important;
+    font-size: 24px !important;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3) !important;
+    z-index: 100000 !important;    /* Highest possible layer */
+    transition: all 0.3s ease !important;
+}
+
+#darkModeToggle:hover {
+    transform: scale(1.1) !important;
+    background: #2ecc71 !important;
+}
